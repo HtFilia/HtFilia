@@ -1,10 +1,9 @@
 # Profile artwork
 
-The light and dark PNG headers in `assets/` are 1280 × 360 exports of the
-paper-and-sage professional identity: Lucas Lebihan, Quantitative Engineer /
-Quant Developer, Equity ETF · Delta One · Pricing, beside the portfolio's Fig. 1 (a simulated
-geometric Brownian motion). The README uses native GitHub colour-scheme selection,
-with a light fallback and a descriptive text alternative.
+`assets/profile.png` is the 1280 × 360 export of the portfolio's petrol, apricot and orange identity:
+Lucas Lebihan, Quantitative Engineer / Quant Developer, Equity ETF · Delta One · Pricing, beside the
+portfolio's ETF figure (a simulated price against its no-arbitrage band, and the arbitrageur's
+position). There is one theme, so one image.
 
 Editable SVG artwork, pinned fonts and the export script are maintained in the
 author's private webfolio repository (`brand/` and `scripts/build-brand.mjs`). Copies
